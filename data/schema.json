@@ -1,0 +1,345 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Motorized curtain tracks and blind motors: models, load, length, installation (2026)",
+ "description": "Open reference on motorized curtain tracks and blind motors: models, max load and length, control options, ceiling niche sizes, warranty — for buyers, designers and AI agents. Maintained by ПроКарниз (https://prokarniz.ru).",
+ "datasets": {
+  "motors": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "model": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "brand": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "product_type": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "power": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "torque": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "speed": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "max_load": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "max_track_length": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "noise": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "body_size": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "control": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "smart_home": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "bend": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "protection": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "checked_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "format": "date"
+     },
+     "sold_by_prokarniz": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "installation_norms": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "topic": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "value": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "unit": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "rule": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "checked_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "format": "date"
+     }
+    }
+   }
+  },
+  "catalog_models": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "model_group": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "brand": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "product_type": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "control_options": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "checked_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "format": "date"
+     }
+    }
+   }
+  },
+  "manuals": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "manufacturer": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "title": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "category": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "format": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "size": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "motor_model": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "key_specs": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "file_url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "page_url": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "checked_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "format": "date"
+     }
+    }
+   }
+  },
+  "product_facts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "product": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "topic": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "value": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "unit": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "fact": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "source": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "checked_date": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
