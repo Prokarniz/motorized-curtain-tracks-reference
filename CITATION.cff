@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Motorized curtain tracks and blind motors: models, load, length, installation (2026)"
+authors:
+  - name: "ПроКарниз"
+    website: "https://prokarniz.ru"
+date-released: 2026-12-15
+license: CC-BY-4.0
+url: "https://prokarniz.ru"
